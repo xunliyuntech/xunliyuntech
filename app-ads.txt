@@ -2,7 +2,7 @@
 # Last Updated: January 15, 2026
 
 # Google AdMob
-google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-2864831916694154, DIRECT, f08c47fec0942fa0
 
 # Facebook Audience Network
 facebook.com, PUB-XXXXXXXXXXXXXXXX, DIRECT, c3e701c0a0a4358c
